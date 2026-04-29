@@ -1,0 +1,1 @@
+const CACHE_NAME="graph-os-v2",ASSETS=["/","/index.html","/system.css","/script.js","/dashboard.js","/dashboard.css"];self.addEventListener("install",(s=>{s.waitUntil(caches.open(CACHE_NAME).then((s=>s.addAll(ASSETS))))})),self.addEventListener("fetch",(s=>{s.respondWith(caches.match(s.request).then((e=>e||fetch(s.request))))}));
